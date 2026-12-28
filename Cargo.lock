@@ -3248,6 +3248,17 @@ dependencies = [
 ]
 
 [[package]]
+name = "particle-puzzle"
+version = "0.1.0"
+dependencies = [
+ "image",
+ "log",
+ "serde",
+ "serde_json",
+ "sunrise-mod-api",
+]
+
+[[package]]
 name = "pbkdf2"
 version = "0.12.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -4668,6 +4679,7 @@ dependencies = [
  "jei",
  "jni 0.21.1",
  "log",
+ "particle-puzzle",
  "starling-pad-bridge",
  "starling-platform",
  "sunrise-client",
@@ -5661,6 +5673,7 @@ version = "0.1.0"
 dependencies = [
  "jei",
  "log",
+ "particle-puzzle",
  "sunrise-addresses",
  "sunrise-client-gameplay",
  "sunrise-controllers",

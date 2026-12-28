@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "particle_puzzle:block/puzzle_projector_top",
+    "bottom": "particle_puzzle:block/puzzle_projector_bottom",
+    "side": "particle_puzzle:block/puzzle_projector_side"
+  }
+}

@@ -44,6 +44,7 @@ starling-platform = { path = "../starling-platform" }
 sunrise-inventory = { path = "../../extras/mods/inventory" }
 jei = { path = "../../extras/mods/jei" }
 sunrise-controllers = { path = "../../extras/mods/controllers" }
+particle-puzzle = { path = "../../extras/mods/particle_puzzle" }
 starling-pad-bridge = { path = "../starling-pad-bridge" }
 log = "0.4"
 

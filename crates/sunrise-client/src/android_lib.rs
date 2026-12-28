@@ -138,6 +138,11 @@ const BUILTINS: &[sunrise_mod_host::BuiltInMod] = &[
         manifest_toml: sunrise_controllers::MANIFEST_TOML,
         hooks: sunrise_controllers::mod_hooks,
     },
+    // Starling CN built-in: Particle Puzzle Projector (toggleable in Options > Mods).
+    sunrise_mod_host::BuiltInMod {
+        manifest_toml: particle_puzzle::MANIFEST_TOML,
+        hooks: particle_puzzle::mod_hooks,
+    },
 ];
 
 include!(concat!(env!("OUT_DIR"), "/builtin_packages.rs"));

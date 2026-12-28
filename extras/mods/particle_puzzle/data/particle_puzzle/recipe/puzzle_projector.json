@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "IGI",
+    "GAG",
+    "IRI"
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "G": "minecraft:glowstone_dust",
+    "A": "minecraft:amethyst_block",
+    "R": "minecraft:redstone"
+  },
+  "result": {
+    "id": "particle_puzzle:puzzle_projector",
+    "count": 1
+  }
+}

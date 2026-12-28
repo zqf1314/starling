@@ -1,0 +1,7 @@
+{
+  "template": "minecraft:lodestone",
+  "properties": {
+    "hardness": 2.5,
+    "light": 11
+  }
+}

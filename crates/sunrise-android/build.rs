@@ -9,7 +9,7 @@ use std::{
 
 /// The built-ins under `extras/mods/` the phone ships (android_lib.rs `BUILTINS`). `controllers`
 /// reads the phone's controllers from the game (crates/starling-pad-bridge).
-const BUILTINS: [&str; 3] = ["inventory", "jei", "controllers"];
+const BUILTINS: [&str; 4] = ["inventory", "jei", "controllers", "particle_puzzle"];
 /// What of a built-in's folder is its package (xtask's `BUILTIN_PACKAGE_FILES` and `_DIRS`).
 const FILES: [&str; 2] = ["sunrise-mod.toml", "pack.png"];
 const DIRS: [&str; 2] = ["assets", "data"];
